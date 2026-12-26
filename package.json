@@ -1,0 +1,37 @@
+{
+  "name": "@physmat/exact-quant-wasm",
+  "version": "1.0.0",
+  "description": "Zero-import 7 KB WebAssembly kernel delivering analytic Black-Scholes Greeks, Newton-Raphson IV (<1 us), 8-pt Gauss-Legendre quadrature & catastrophic-cancellation-free 106-bit DD variance.",
+  "type": "module",
+  "license": "MIT",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "bin": {
+    "pkg": "./cli.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "cli.mjs",
+    "exact_quant_wasm.wasm",
+    "LICENSE",
+    "README.md",
+    "manifest.sha256.json"
+  ],
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "homepage": "https://physmatlab.com/tools.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/physmat-lab/exact-quant-wasm.git"
+  },
+  "keywords": [
+    "wasm",
+    "webassembly",
+    "zero-dependencies",
+    "physmat",
+    "quant-finance"
+  ]
+}

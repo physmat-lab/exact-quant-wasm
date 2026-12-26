@@ -1,0 +1,11 @@
+{
+  "schema": "PHYSMAT_OPEN_CORE_MANIFEST_V1",
+  "id": "exact_quant_wasm",
+  "pkg_name": "exact-quant-wasm",
+  "ocean_mode": "RED_OCEAN_CRUSHER",
+  "wasm_file": "exact_quant_wasm.wasm",
+  "wasm_bytes": 7268,
+  "wasm_sha256": "d1bb69faa17b5a8818fde752f0f1480182be184eccd26287499b5df953a9215a",
+  "sterile_leaks": 0,
+  "built_at_utc": "2026-12-26T13:35:28Z"
+}
